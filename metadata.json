@@ -1,0 +1,7 @@
+{
+  "name": "Life RPG - ML Powered Growth",
+  "description": "A gamified personal growth platform using machine learning to predict life stats from behavioral data, featuring social graph analysis and real-time visualization.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
